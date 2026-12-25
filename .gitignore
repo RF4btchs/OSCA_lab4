@@ -1,5 +1,3 @@
-ruvector.db
-.swarm/
 bin/
 *.exe
 *.tmp
